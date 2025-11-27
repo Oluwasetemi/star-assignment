@@ -3,6 +3,16 @@ export function range(start, end, step = 1) {
   const output = []
 
   //  implement a range function
+  let beginNum = start;
+  let stopNum = end;
+  if (end === undefined) {
+    stopNum = start;
+    beginNum = 0;
+  }
+
+  for (let i = beginNum; i < stopNum; i += step) {
+    output.push(i);
+  }
 
   return output
 }
